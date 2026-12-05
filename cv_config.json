@@ -2,23 +2,5 @@
   "plan_file": "cv_building_plan.html",
   "interval_seconds": 300,
   "max_iterations": 10,
-  "output_dir": "output",
-  "claude": {
-    "role": "thinker_and_architect",
-    "endpoint": "https://api.anthropic.com/v1/messages",
-    "api_key": "YOUR_ANTHROPIC_API_KEY",
-    "model": "claude-sonnet-4-5"
-  },
-  "codex": {
-    "role": "organiser",
-    "endpoint": "https://api.openai.com/v1/chat/completions",
-    "api_key": "YOUR_OPENAI_API_KEY",
-    "model": "gpt-4o"
-  },
-  "devin": {
-    "role": "debugger",
-    "endpoint": "https://api.devin.ai/v1/chat/completions",
-    "api_key": "YOUR_DEVIN_API_KEY",
-    "model": "devin-1"
-  }
+  "github_token": "GITHUB_TOKEN"
 }
