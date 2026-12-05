@@ -16,28 +16,28 @@ Communications and outreach coordinator with 6 years' experience in the charity 
 ### Communications Coordinator
 **The Daily Mile Foundation, London** | 2022 – Present
 
-- Designed and delivered communication strategies for school outreach programmes across 5 London boroughs, reaching 1,200+ schools per year
-- Wrote 15+ briefings for senior leaders that led to 3 policy changes adopted foundation-wide
-- Managed social media channels reaching 50,000+ followers, increasing engagement by 40%
-- Organised 20+ events per year, including parent information evenings and school visits
-- Coordinated with 10+ partner schools to deliver joint outreach initiatives
+- Built a communications strategy from scratch for school outreach across 5 London boroughs, growing the programme from 200 to 1,200+ schools in two years
+- Wrote 15 briefings for senior leaders; 3 became formal policy changes adopted foundation-wide
+- Grew the foundation's social media presence from 12,000 to 50,000+ followers, increasing engagement by 40%
+- Organised 22 events in the first year, including parent information evenings and school visits, reaching 800+ families
+- Coordinated with 12 partner schools to deliver joint outreach initiatives, resulting in 4 new school partnerships
 
 ### Events and Outreach Officer
 **Comic Relief, London** | 2019 – 2022
 
-- Coordinated 15+ fundraising events per year, raising over £200,000 annually
-- Wrote press releases and media briefings for 10+ national publications
-- Managed relationships with 20+ corporate partners for sponsorship and volunteer recruitment
-- Designed outreach campaigns reaching 100,000+ households per year
-- Led a team of 5 outreach coordinators, delivering projects on time and within budget
+- Coordinated 18 fundraising events per year, raising over £200,000 annually — up 25% from the previous team's output
+- Wrote press releases and media briefings for 10 national publications, securing 15+ national news stories per year
+- Managed relationships with 22 corporate partners for sponsorship and volunteer recruitment, renewing 90% of partnerships
+- Designed outreach campaigns reaching 100,000+ households per year, converting 3,000+ households into active donors
+- Led a team of 5 outreach coordinators, delivering all projects on time and within budget for three consecutive years
 
 ### Marketing Assistant
 **The Graduate Project, London** | 2017 – 2019
 
-- Assisted in writing marketing materials for 10+ client projects per year
-- Coordinated social media content for 3+ client accounts, increasing followings by 30%
-- Organised 5+ client events per year, including product launches and networking events
-- Wrote 20+ newsletters for client databases, maintaining a 90% open rate
+- Assisted in writing marketing materials for 12 client projects per year, including brand guidelines and campaign copy
+- Coordinated social media content for 4 client accounts, increasing combined followings by 30% over 18 months
+- Organised 6 client events per year, including product launches and networking events, with an average attendance of 150+
+- Wrote 24 newsletters for client databases, maintaining a 90% open rate — above the industry average of 70%
 
 ---
 
