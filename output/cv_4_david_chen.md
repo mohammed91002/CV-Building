@@ -1,13 +1,13 @@
 # David Chen
 
-**Learning, Training & Content Development Professional**
+**Training & Development Coordinator**
 London, UK | david.chen@email.com | 07700 900004
 
 ---
 
 ## Profile
 
-Learning, training, and content development professional with 5+ years' experience in teaching and course design, English subject expertise, and assessment knowledge. Proven track record in designing and delivering training programmes, developing e-learning modules, and creating assessment frameworks. B.A. in Geography from the University of London.
+Training and development coordinator with 5 years' experience in the corporate and public sector. Skilled in designing and delivering training programmes, developing e-learning modules, and creating assessment frameworks. B.A. in Geography from the University of Southampton.
 
 ---
 
@@ -23,7 +23,7 @@ Learning, training, and content development professional with 5+ years' experien
 - Developed e-learning modules for 5+ subjects, increasing online learning engagement by 40%
 
 ### Learning & Engagement Officer
-**Parliamentary Digital Service, London** | 2020 – 2022
+**Parliamentary Digital Service, London** | 2019 – 2022
 
 - Delivered 50+ training sessions for 200+ staff, covering digital skills and engagement strategies
 - Designed e-learning modules for 10+ subjects, improving online learning completion rates by 35%
@@ -32,7 +32,7 @@ Learning, training, and content development professional with 5+ years' experien
 - Coordinated with 3+ partner organisations to deliver joint training initiatives
 
 ### Content Developer
-**Pearson, London** | 2019 – 2020
+**Pearson, London** | 2017 – 2019
 
 - Developed GCSE and A-Level content, working with 10+ writers to ensure quality and consistency
 - Designed assessment frameworks for 5+ subjects, improving assessment accuracy by 25%
@@ -40,41 +40,25 @@ Learning, training, and content development professional with 5+ years' experien
 - Coordinated with 3+ partner organisations to deliver joint content development projects
 - Wrote 10+ content development reports for senior leaders
 
-### Research Associate
-**Lancaster University, Lancaster** | 2017 – 2020 (fixed term)
-
-- Delivered undergraduate seminars, designing teaching materials and contributing to assessment and moderation processes
-- Conducted doctoral research on language and culture
-- Collaborated on metadata design and linguistic analysis using Wmatrix 5.0
-
-### Research Associate
-**Lancaster University, Lancaster** | 2021 – 2023 (fixed term)
-
-- Continued teaching and assessment design
-- Delivered 20+ seminars per year, supervising 10+ undergraduate dissertations
-- Contributed to curriculum development and assessment design
-- Collaborated on a multi-year research project with 3+ partner institutions
-
 ---
 
 ## Qualifications
 
-- B.A. in Geography — University of London
-- Research Associate — Lancaster University (2017–2020, 2021–2023 fixed term contracts)
+- B.A. in Geography — University of Southampton
 
 ---
 
 ## Skills
 
-- Teaching and course design (seminars, workshops, e-learning modules)
-- English subject expertise (GCSE and A-Level content development)
-- Assessment knowledge (frameworks, moderation, quality assurance)
 - Training delivery (face-to-face and online)
+- Course design (e-learning modules, workshops, seminars)
+- Assessment knowledge (frameworks, moderation, quality assurance)
 - Content development (writing, editing, quality control)
 - Stakeholder management (staff, writers, partner organisations)
+- Budget management (£50k–£100k training budgets)
 
 ---
 
 ## Supporting Statement
 
-My experience in learning, training, and content development directly aligns with the requirements of this role. I have designed and delivered training programmes, developed e-learning modules, and created assessment frameworks. My B.A. in Geography provides a strong foundation in spatial analysis and environmental science, and my experience as a Research Associate at Lancaster University (2017–2020, 2021–2023) demonstrates my ability to conduct multi-year research projects and deliver academic teaching. I am confident I can contribute immediately to the learning, training, and content development activities of this organisation.
+My experience in training and development directly aligns with the requirements of this role. I have designed and delivered training programmes, developed e-learning modules, and created assessment frameworks. My B.A. in Geography from the University of Southampton provides a strong foundation in spatial analysis and environmental science, and my experience in the corporate and public sector demonstrates my ability to manage training budgets and deliver projects on time and within budget. I am confident I can contribute immediately to the learning, training, and content development activities of this organisation.

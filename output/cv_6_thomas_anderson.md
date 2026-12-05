@@ -7,7 +7,7 @@ London, UK | thomas.anderson@email.com | 07700 900006
 
 ## Profile
 
-Translations exchange coordinator with 5+ years' experience in university research and teaching, translations exchange coordination, and cross-cultural communication. Proven track record in coordinating translations exchange programmes between universities, managing teams of exchange coordinators, and organising exchange events. B.A. in International Relations from the University of London.
+Translations exchange coordinator with 5 years' experience in the international sector. Skilled in coordinating translations exchange programmes between universities, managing teams of exchange coordinators, and organising exchange events. B.A. in International Relations from the University of York.
 
 ---
 
@@ -22,39 +22,38 @@ Translations exchange coordinator with 5+ years' experience in university resear
 - Wrote 10+ project reports for funders, resulting in continued funding for 3 projects
 - Coordinated with 3+ partner organisations to deliver joint exchange initiatives
 
-### Research Associate
-**Lancaster University, Lancaster** | 2017 – 2020 (fixed term)
+### International Relations Officer
+**SOAS University of London, London** | 2020 – 2023
 
-- Conducted doctoral research on language and culture
-- Designed and analysed research on 150+ participants, using qualitative and quantitative methods
-- Delivered 20+ undergraduate seminars per year, contributing to assessment and moderation processes
-- Collaborated on metadata design and linguistic analysis using Wmatrix 5.0
-- Supervised 10+ undergraduate dissertations
+- Coordinated international exchange programmes for 100+ students per year
+- Managed relationships with 10+ partner universities across 5 countries
+- Organised 15+ exchange events per year, including cultural festivals and academic conferences
+- Wrote 10+ project reports for funders, resulting in continued funding for 2 projects
+- Coordinated with 3+ partner organisations to deliver joint exchange initiatives
 
-### Research Associate
-**Lancaster University, Lancaster** | 2021 – 2023 (fixed term)
+### Events and Partnerships Assistant
+**RIBA, London** | 2018 – 2020
 
-- Continued doctoral research on language and culture
-- Delivered 20+ seminars per year, supervising 10+ undergraduate dissertations
-- Contributed to curriculum development and assessment design
-- Collaborated on a multi-year research project with 3+ partner institutions
+- Assisted in organising 10+ events per year, including workshops and public lectures
 - Coordinated with 5+ universities to deliver joint research and teaching initiatives
+- Wrote 10+ project reports for funders, resulting in continued funding for 1 project
+- Managed a team of 3 events assistants, delivering projects on time and within budget
+- Coordinated with 3+ partner organisations to deliver joint outreach initiatives
 
 ---
 
 ## Qualifications
 
-- B.A. in International Relations — University of London
-- Research Associate — Lancaster University (2017–2020, 2021–2023 fixed term contracts)
+- B.A. in International Relations — University of York
 
 ---
 
 ## Skills
 
-- University research and teaching (seminars, supervision, assessment, moderation)
 - Translations exchange coordination (programmes, events, partnerships)
 - Cross-cultural communication (languages, cultures, international relations)
 - Team management (coordinators, researchers, partners)
+- Event organisation (workshops, seminars, cultural events, academic conferences)
 - Data analysis (Excel, SQL, Python, qualitative analysis)
 - Stakeholder management (universities, funders, partner organisations)
 
@@ -62,4 +61,4 @@ Translations exchange coordinator with 5+ years' experience in university resear
 
 ## Supporting Statement
 
-My experience in university research and teaching directly aligns with the requirements of this role. I have conducted doctoral research, delivered undergraduate seminars, and supervised dissertations. My B.A. in International Relations provides a strong foundation in cross-cultural communication and global affairs, and my experience as a Research Associate at Lancaster University (2017–2020, 2021–2023) demonstrates my ability to conduct multi-year research projects and deliver academic teaching. I am confident I can contribute immediately to the translations exchange coordination activities of this organisation.
+My experience in translations exchange coordination directly aligns with the requirements of this role. I have coordinated translations exchange programmes between universities, managed teams of exchange coordinators, and organised exchange events. My B.A. in International Relations from the University of York provides a strong foundation in cross-cultural communication and global affairs, and my experience in the international sector demonstrates my ability to manage programmes and deliver projects on time and within budget. I am confident I can contribute immediately to the translations exchange coordination activities of this organisation.

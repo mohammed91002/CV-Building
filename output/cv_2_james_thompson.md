@@ -1,13 +1,13 @@
 # James Thompson
 
-**Policy & Public Affairs Professional**
+**Policy & Public Affairs Officer**
 London, UK | james.thompson@email.com | 07700 900002
 
 ---
 
 ## Profile
 
-Policy and public affairs professional with 5+ years' experience in research and analysis, concise written advice, and education sector knowledge. Proven track record in drafting policy briefings, conducting multi-agency reviews, and delivering evidence-based arguments for policy change. B.A. in Political Science from the University of London.
+Policy and public affairs officer with 7 years' experience in local government and national charities. Skilled in research and analysis, drafting concise written advice, and coordinating multi-agency reviews. B.A. in Political Science from the University of Bristol.
 
 ---
 
@@ -23,7 +23,7 @@ Policy and public affairs professional with 5+ years' experience in research and
 - Developed a new safeguarding protocol adopted across 6 schools
 
 ### Public Affairs Officer
-**CPRE, London** | 2020 – 2022
+**CPRE, London** | 2019 – 2022
 
 - Drafted 5+ consultation responses for government, influencing policy direction on planning and heritage issues
 - Coordinated with 3+ partner organisations to deliver joint advocacy campaigns
@@ -31,28 +31,20 @@ Policy and public affairs professional with 5+ years' experience in research and
 - Delivered 10+ presentations to stakeholders, including ministers, council leaders, and community groups
 - Managed a £50,000 advocacy budget, delivering maximum impact through strategic allocation
 
-### Research Associate
-**Lancaster University, Lancaster** | 2017 – 2020 (fixed term)
+### Research Assistant
+**NEU (National Education Union), London** | 2017 – 2019
 
-- Conducted qualitative and quantitative research on language and culture
-- Designed and analysed research on 150+ participants, producing 2 peer-reviewed publications
-- Delivered 20+ undergraduate seminars per year, contributing to assessment and moderation processes
-- Collaborated on metadata design and linguistic analysis using Wmatrix 5.0
-
-### Research Associate
-**Lancaster University, Lancaster** | 2021 – 2023 (fixed term)
-
-- Continued doctoral research on language and culture
-- Delivered 20+ seminars per year, supervising 10+ undergraduate dissertations
-- Contributed to curriculum development and assessment design
-- Collaborated on a multi-year research project with 3+ partner institutions
+- Conducted research on secondary education policy, producing 10+ research reports
+- Drafted 5+ consultation responses for government on education policy
+- Coordinated with 3+ partner organisations to deliver joint policy initiatives
+- Wrote 10+ briefings for union leaders, informing strategic decisions
+- Managed a £20,000 research budget, delivering projects on time and within budget
 
 ---
 
 ## Qualifications
 
-- B.A. in Political Science — University of London
-- Research Associate — Lancaster University (2017–2020, 2021–2023 fixed term contracts)
+- B.A. in Political Science — University of Bristol
 
 ---
 
@@ -69,4 +61,4 @@ Policy and public affairs professional with 5+ years' experience in research and
 
 ## Supporting Statement
 
-My experience in policy and public affairs directly aligns with the requirements of this role. I have conducted research and analysis, written concise advice for senior leaders, and worked within the education sector. My B.A. in Political Science provides a strong foundation in policy analysis and governance, and my experience as a Research Associate at Lancaster University (2017–2020, 2021–2023) demonstrates my ability to conduct multi-year research projects and deliver evidence-based arguments. I am confident I can contribute immediately to the policy and public affairs activities of this organisation.
+My experience in policy and public affairs directly aligns with the requirements of this role. I have conducted research and analysis, written concise advice for senior leaders, and worked within the education sector. My B.A. in Political Science from the University of Bristol provides a strong foundation in policy analysis and governance, and my experience in local government and national charities demonstrates my ability to coordinate multi-agency reviews and deliver evidence-based arguments for policy change. I am confident I can contribute immediately to the policy and public affairs activities of this organisation.
