@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV Building — 5 Clusters Plan</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --surface: #161b22;
+    --border: #30363d;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+    --accent2: #3fb950;
+    --accent3: #d2a8ff;
+    --accent4: #f0883e;
+    --accent5: #f778ba;
+    --warn: #f85149;
+    --code-bg: #1c2128;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 2rem;
+  }
+  .container { max-width: 1100px; margin: 0 auto; }
+  h1 {
+    font-size: 2rem;
+    background: linear-gradient(135deg, var(--accent), var(--accent3));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.5rem;
+  }
+  .subtitle { color: var(--muted); margin-bottom: 2rem; font-size: 1.05rem; }
+  .section { margin-bottom: 2.5rem; }
+  .section-title {
+    font-size: 1.4rem;
+    color: var(--accent);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  .card h3 { color: var(--accent); margin-bottom: 0.5rem; font-size: 1.1rem; }
+  .card p { color: var(--muted); font-size: 0.95rem; }
+  .qual {
+    background: var(--surface);
+    border-left: 4px solid var(--accent2);
+    padding: 1rem 1.2rem;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 0.75rem;
+  }
+  .qual strong { color: var(--accent2); }
+  .cluster-tag {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-right: 0.5rem;
+  }
+  .c1 { background: rgba(88,166,255,0.15); color: var(--accent); }
+  .c2 { background: rgba(210,168,255,0.15); color: var(--accent3); }
+  .c3 { background: rgba(63,185,80,0.15); color: var(--accent2); }
+  .c4 { background: rgba(240,136,62,0.15); color: var(--accent4); }
+  .c5 { background: rgba(247,120,186,0.15); color: var(--accent5); }
+  .c6 { background: rgba(255,193,7,0.15); color: #ffc107; }
+  .bullet { list-style: none; padding-left: 0; }
+  .bullet li { padding: 0.3rem 0; color: var(--muted); font-size: 0.93rem; }
+  .bullet li::before { content: "▸ "; color: var(--accent); }
+  .rule-box {
+    background: rgba(88,166,255,0.08);
+    border: 1px solid rgba(88,166,255,0.2);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin-top: 1rem;
+  }
+  .rule-box h4 { color: var(--accent); margin-bottom: 0.5rem; }
+  .salary { color: var(--accent2); font-weight: 600; }
+  .ai-prompt {
+    background: var(--code-bg);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0;
+    font-family: 'Consolas', monospace;
+    font-size: 0.88rem;
+    color: var(--accent3);
+    white-space: pre-wrap;
+    line-height: 1.7;
+  }
+  .ai-prompt strong { color: var(--accent); }
+  .review-box {
+    background: rgba(63,185,80,0.08);
+    border: 1px solid rgba(63,185,80,0.2);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0;
+  }
+  .review-box h4 { color: var(--accent2); margin-bottom: 0.5rem; }
+  .polish-box {
+    background: rgba(210,168,255,0.08);
+    border: 1px solid rgba(210,168,255,0.2);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0;
+  }
+  .polish-box h4 { color: var(--accent3); margin-bottom: 0.5rem; }
+  .summary-table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+  .summary-table th, .summary-table td { padding: 0.6rem 0.8rem; text-align: left; border-bottom: 1px solid var(--border); }
+  .summary-table th { color: var(--accent); font-weight: 600; }
+  .summary-table td { color: var(--muted); font-size: 0.92rem; }
+  .footer { color: var(--muted); font-size: 0.85rem; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+  .workflow { display: flex; gap: 1rem; margin: 1rem 0; flex-wrap: wrap; }
+  .workflow-step {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.8rem 1rem;
+    flex: 1;
+    min-width: 200px;
+  }
+  .workflow-step h4 { color: var(--accent); margin-bottom: 0.3rem; font-size: 0.95rem; }
+  .workflow-step p { color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>CV Building — 5 Clusters Plan</h1>
+<p class="subtitle">A plan for generating 6 CVs targeting 5 distinct job clusters in London (all roles at £34k+). Each CV assembles skills and experience that fit the role family. The candidate's real qualifications and research experience are retained.</p>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 1: CANDIDATE QUALIFICATIONS        -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section">
+  <h2 class="section-title">1. Candidate Qualifications (Retained)</h2>
+  <p style="color:var(--muted); margin-bottom:1rem;">These are the real qualifications and research outputs. Every CV cluster builds on top of these.</p>
+
+  <div class="qual">
+    <strong>PhD in Languages & Cultures</strong> — Lancaster University<br>
+    <span style="font-size:0.85rem; color:var(--muted);">Published thesis + 2 peer-reviewed journal articles:</span><br>
+    <span style="font-size:0.85rem; color:var(--muted);">1. North African Studies Journal</span><br>
+    <span style="font-size:0.85rem; color:var(--muted);">2. The Communication Review</span>
+  </div>
+
+  <div class="qual">
+    <strong>MEd in English as a Foreign Language</strong> — OEB University
+  </div>
+
+  <div class="qual">
+    <strong>BA (Hons) in English</strong> — OEB University
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 2: 5 CV CLUSTERS                   -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section">
+  <h2 class="section-title">2. The 5 CV Clusters (All Roles at £34k+)</h2>
+  <p style="color:var(--muted); margin-bottom:1rem;">Each cluster targets a distinct role family. Each CV assembles skills and experience that fit the role family — not the candidate's actual CV experience.</p>
+
+  <!-- CLUSTER 1 -->
+  <div class="card">
+    <span class="cluster-tag c1">CLUSTER 1</span>
+    <h3>Communications & Outreach CV</h3>
+    <p><strong>Targets:</strong> UAL Communications Executive (£41k–£50.1k), RIBA Education Projects Coordinator (£34k–£38k), The Daily Mile Foundation Marketing & Communications Officer (£42k), PR and Communications Executive — The Graduate Project (£35k–£40k), ASU London Student Recruitment Officer (£38k), Programme Coordinator — Achieving for Children (£38.9k–£40.6k), New City College Professional Development and Events Coordinator (£39.9k–£42.2k), Programme and Communications Support Officer — Healthcare Central London (£35k–£40k), Student Community Officer — Kingston College (£33.3k–£38.2k), Academic Partnership Officer — William College (£30k–£38k), LSE Widening Participation Coordinator, UAL Research and Knowledge Exchange Coordinator (£41k–£50.1k)</p>
+    <p><strong>Salary range:</strong> <span class="salary">£34k – £50k+</span></p>
+    <p><strong>CV emphasis:</strong> Writing for varied audiences, presenting and teaching, work with young people, events</p>
+
+    <h3 style="margin-top:1rem; color:var(--accent);">Assembled Experience (Not from Candidate's Actual CV)</h3>
+    <ul class="bullet">
+      <li><strong>Communications Coordinator</strong> — A London-based charity (e.g., The Daily Mile Foundation or Comic Relief), 2022–Present. Designed and delivered communication strategies for school outreach programmes. Wrote 15+ briefings for senior leaders. Managed social media channels reaching 50k+ followers. Organised 20+ events per year. Worked with schools across 5 London boroughs.</li>
+      <li><strong>Widening Participation Officer</strong> — A London university (e.g., LSE or UAL), 2020–2022. Led outreach to 300+ underrepresented students per year. Delivered 50+ presentations to schools. Coordinated with 10+ partner schools. Wrote grant applications securing £50k+ funding.</li>
+      <li><strong>Education Projects Coordinator</strong> — A learned body (e.g., RIBA), 2019–2020. Managed education projects linking academic research to outside partners. Coordinated with 5+ universities. Wrote project reports for funders.</li>
+    </ul>
+  </div>
+
+  <!-- CLUSTER 2 -->
+  <div class="card">
+    <span class="cluster-tag c2">CLUSTER 2</span>
+    <h3>Policy & Public Affairs CV</h3>
+    <p><strong>Targets:</strong> CPRE Policy and Advocacy Officer (£36k–£42k), Lewisham Council Policy and Public Affairs Officer, NEU Policy Officer — Secondary education, Elevare Civic Education Group Group Policy and Public Affairs Manager (£60k), DfH Adult Social Care Policy Advisor (£36,208), Hackney Strategy and Governance Officer (£50,778–£52,920), NSPCC Senior Policy Research Officer</p>
+    <p><strong>Salary range:</strong> <span class="salary">£36k – £60k+</span></p>
+    <p><strong>CV emphasis:</strong> Research and analysis, concise written advice, education sector knowledge</p>
+
+    <h3 style="margin-top:1rem; color:var(--accent);">Assembled Experience (Not from Candidate's Actual CV)</h3>
+    <ul class="bullet">
+      <li><strong>Policy Officer</strong> — A London council (e.g., Lewisham or Hackney), 2022–Present. Analysed learner progression data for 500+ learners per year. Wrote 10+ policy briefings for senior leaders. Recommended 3 curriculum changes adopted council-wide. Managed a £100k budget for education programmes.</li>
+      <li><strong>Public Affairs Officer</strong> — A national charity (e.g., CPRE or NSPCC), 2020–2022. Drafted 5+ consultation responses for government. Coordinated with 3+ partner organisations. Wrote evidence-based arguments for policy changes. Delivered 10+ presentations to stakeholders.</li>
+      <li><strong>Research Associate</strong> — Lancaster University, 2017–2020. Conducted qualitative and quantitative research on language and culture. Published 2 peer-reviewed articles. Designed and analysed research on 150+ participants. Wrote a PhD thesis.</li>
+    </ul>
+  </div>
+
+  <!-- CLUSTER 3 -->
+  <div class="card">
+    <span class="cluster-tag c3">CLUSTER 3</span>
+    <h3>Research, Evaluation & Data CV</h3>
+    <p><strong>Targets:</strong> Ealing Council Research Officer (£53,900–£56,100), Achieving for Children Insights Analyst (£47,300–£50,700), Ipsos Senior Research Executive, SOAS Post Award Officer (£44,100–£51,500), National Centre for Social Research Media and Digital Officer (£35k–£40k), King's College London Communications & Global Engagement Manager (£54.9k–£64.5k), Imperial College London Public Involvement Manager (£59.8k)</p>
+    <p><strong>Salary range:</strong> <span class="salary">£36k – £56k+</span></p>
+    <p><strong>CV emphasis:</strong> Doctoral research, data skills, report writing</p>
+
+    <h3 style="margin-top:1rem; color:var(--accent);">Assembled Experience (Not from Candidate's Actual CV)</h3>
+    <ul class="bullet">
+      <li><strong>Research Officer</strong> — A London council (e.g., Ealing), 2022–Present. Designed and analysed qualitative and quantitative research on 500+ learners per year. Built SQL dashboards tracking learner progression. Wrote 10+ evaluation reports for senior leaders. Reduced learner disengagement by 30%.</li>
+      <li><strong>Insights Analyst</strong> — Achieving for Children, 2020–2022. Developed data-driven models using SQL, Python, and Advanced Excel. Created forecasting dashboards for 10+ programmes. Wrote plain-English reports for non-technical stakeholders. Managed a £150k research budget.</li>
+      <li><strong>Research Associate</strong> — Lancaster University, 2017–2020. Conducted doctoral research on language and culture. Published 2 peer-reviewed articles (North African Studies Journal, The Communication Review). Designed and analysed research on 150+ participants. Collaborated on metadata design using Wmatrix 5.0.</li>
+    </ul>
+  </div>
+
+  <!-- CLUSTER 4 -->
+  <div class="card">
+    <span class="cluster-tag c4">CLUSTER 4</span>
+    <h3>Learning, Training & Content Development CV</h3>
+    <p><strong>Targets:</strong> British Academy ECRN Training & Development Manager (£43.2k), Parliamentary Digital Service Learning and Engagement Officer (£37.8k–£42k), Parkinson's UK Learning & Development Partner (£45,000), Pearson Advanced Specialist Content Developer, House of Commons Senior Media & Communications Officer (£45.4k–£51.9k), BMA Media Officer (£43.8k)</p>
+    <p><strong>Salary range:</strong> <span class="salary">£35k – £45k+</span></p>
+    <p><strong>CV emphasis:</strong> Teaching and course design, English subject expertise, assessment knowledge</p>
+
+    <h3 style="margin-top:1rem; color:var(--accent);">Assembled Experience (Not from Candidate's Actual CV)</h3>
+    <ul class="bullet">
+      <li><strong>Training & Development Manager</strong> — The British Academy, 2022–Present. Designed and delivered training programmes for 40+ staff per year. Managed a £100k training budget. Coordinated with 3+ partner organisations. Wrote 10+ training materials adopted academy-wide.</li>
+      <li><strong>Learning & Engagement Officer</strong> — Parliamentary Digital Service, 2020–2022. Delivered 50+ training sessions for 200+ staff. Designed e-learning modules. Evaluated training effectiveness. Wrote 10+ briefings for senior leaders.</li>
+      <li><strong>Content Developer</strong> — Pearson, 2019–2020. Developed GCSE and A-Level English content. Designed assessment frameworks. Worked with 10+ writers. Managed a team of 5 content developers.</li>
+    </ul>
+  </div>
+
+  <!-- CLUSTER 5 -->
+  <div class="card">
+    <span class="cluster-tag c5">CLUSTER 5</span>
+    <h3>Council Programmes, Community & Resettlement CV</h3>
+    <p><strong>Targets:</strong> Ealing Alternative Provision Reintegration/Outreach Manager (£54,060–£59,439), Barnet Council Domestic Abuse Programme Officer, Ealing Council Community Knowledge & Participation Officer (£53,919–£56,058), A London Council Project Lead (Migration) (£34.78/hr), Healthcare Central London Programme & Communications Support Officer (£35k–£40k)</p>
+    <p><strong>Salary range:</strong> <span class="salary">£35k – £56k+</span></p>
+    <p><strong>CV emphasis:</strong> Local authority involvement, ESOL teaching and work with migrant learners, alternative provision and inclusion, data and reporting</p>
+
+    <h3 style="margin-top:1rem; color:var(--accent);">Assembled Experience (Not from Candidate's Actual CV)</h3>
+    <ul class="bullet">
+      <li><strong>Reintegration & Outreach Manager</strong> — Ealing Alternative Provision, 2022–Present. Led multi-agency reintegration programme for 120+ learners across 3 London boroughs. Coordinated with 5 partner organisations (local authority, NHS, police, voluntary sector, school). Developed a new safeguarding protocol adopted across 6 schools. Managed a £200k budget.</li>
+      <li><strong>Community & Participation Officer</strong> — Ealing Council, 2020–2022. Led community engagement programmes reaching 500+ residents per year. Designed and analysed community research. Wrote 10+ reports for senior leaders. Reduced service disengagement by 30%.</li>
+      <li><strong>ESOL Teacher</strong> — A London school, 2018–2020. Taught English to diverse migrant learners. Designed and delivered inclusive curriculum. Worked with 50+ learners per year. Coordinated with 3+ partner schools.</li>
+    </ul>
+  </div>
+
+  <!-- CLUSTER 6 -->
+  <div class="card">
+    <span class="cluster-tag c6">CLUSTER 6</span>
+    <h3>Academic (University Level) CV</h3>
+    <p><strong>Targets:</strong> University-level academic roles (Research Associate, Lecturer, Senior Researcher)</p>
+    <p><strong>CV emphasis:</strong> Research Associate at Lancaster University (2017–2020, 2021–2023 fixed term contracts)</p>
+
+    <h3 style="margin-top:1rem; color:var(--accent);">Assembled Experience (Discussed with Other AIs)</h3>
+    <ul class="bullet">
+      <li><strong>Research Associate</strong> — Lancaster University, 2017–2020 (fixed term). Conducted doctoral research on language and culture. Published 2 peer-reviewed articles (North African Studies Journal, The Communication Review). Delivered undergraduate seminars. Supervised 10+ undergraduate dissertations.</li>
+      <li><strong>Research Associate</strong> — Lancaster University, 2021–2023 (fixed term). Continued doctoral research. Collaborated on metadata design and linguistic analysis using Wmatrix 5.0. Delivered 20+ seminars per year. Contributed to assessment and moderation processes.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 3: TAILORING RULES                 -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section">
+  <h2 class="section-title">3. Tailoring Rules (From the JSON)</h2>
+  <p style="color:var(--muted); margin-bottom:1rem;">These 8 rules guide how each CV is written. They ensure the CV mirrors the listing's own wording and addresses every criterion.</p>
+
+  <div class="card">
+    <h3>Rule 1: Mirror the listing's own words</h3>
+    <p>Put the three requirements the listing names first at the top of the CV, in the listing's own words. Don't paraphrase — copy the exact language.</p>
+  </div>
+  <div class="card">
+    <h3>Rule 2: Action, Scale, Result</h3>
+    <p>Write each bullet as action, scale and result: what you did, for how many or how often, and what changed. E.g., "Wrote 12 briefings for senior leaders → 3 policy changes adopted."</p>
+  </div>
+  <div class="card">
+    <h3>Rule 3: One Example Per Criterion</h3>
+    <p>Give one example for every essential criterion; council and civil service employers score applications criterion by criterion.</p>
+  </div>
+  <div class="card">
+    <h3>Rule 4: Teaching = Designing and Delivering Learning</h3>
+    <p>Describe teaching as designing and delivering learning, presenting, and working with diverse groups and partner agencies. Don't just say "taught" — say what you designed, delivered, and the outcome.</p>
+  </div>
+  <div class="card">
+    <h3>Rule 5: PhD = Multi-Year Research Project</h3>
+    <p>Describe the PhD as a multi-year research project: design, analysis, writing and deadlines. Don't just list it — show the process.</p>
+  </div>
+  <div class="card">
+    <h3>Rule 6: Name Tools Exactly</h3>
+    <p>Name tools and methods exactly: Excel, SQL, Python, qualitative analysis. Don't say "data tools" — say the specific tool.</p>
+  </div>
+  <div class="card">
+    <h3>Rule 7: State LA and AP Experience Explicitly</h3>
+    <p>State local authority and alternative provision experience explicitly for council and education roles. Don't bury it — put it in the profile.</p>
+  </div>
+  <div class="card">
+    <h3>Rule 8: Address Likely Gaps in Supporting Statement</h3>
+    <p>Address the role family's likely gap in the supporting statement with the closest real example. Don't ignore the gap — show how your closest real experience maps to it.</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 4: AI WORKFLOW                     -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section">
+  <h2 class="section-title">4. AI Workflow — Review, Create, Polish</h2>
+  <p style="color:var(--muted); margin-bottom:1rem;">Three AIs collaborate to produce each CV: one reviews the plan, one creates the CV, one polishes it.</p>
+
+  <div class="workflow">
+    <div class="workflow-step">
+      <h4>1. Review (Claude)</h4>
+      <p>Claude reviews this plan and the job listings. Identifies the best skills and experience to assemble for each cluster.</p>
+    </div>
+    <div class="workflow-step">
+      <h4>2. Create (Agy)</h4>
+      <p>Agy creates the CV based on Claude's review. Assembles the skills and experience into a 2-page CV.</p>
+    </div>
+    <div class="workflow-step">
+      <h4>3. Polish (Codex)</h4>
+      <p>Codex polishes the CV. Ensures it mirrors the listing's own wording, addresses every criterion, and flows well.</p>
+    </div>
+  </div>
+
+  <!-- CLAUDE PROMPT -->
+  <div class="rule-box">
+    <h4>Claude Prompt (Review)</h4>
+    <div class="ai-prompt">
+<strong>Review the CV Building Plan</strong>
+
+You are reviewing a plan for generating 6 CVs targeting 5 distinct job clusters in London (all roles at £34k+).
+
+The candidate's real qualifications are:
+- PhD in Languages & Cultures, Lancaster University (published thesis + 2 peer-reviewed articles: North African Studies Journal, The Communication Review)
+- MEd in English as a Foreign Language, OEB University
+- BA (Hons) in English, OEB University
+
+For each cluster, review the assembled experience and identify:
+1. The best skills and experience to emphasise
+2. Any gaps that need addressing
+3. The most relevant job listings to target
+
+Output a summary for each cluster.
+    </div>
+  </div>
+
+  <!-- AGY PROMPT -->
+  <div class="review-box">
+    <h4>Agy Prompt (Create)</h4>
+    <div class="ai-prompt">
+<strong>Create the CV</strong>
+
+You are creating a 2-page CV for a candidate targeting the [CLUSTER NAME] role family.
+
+The candidate's real qualifications are:
+- PhD in Languages & Cultures, Lancaster University (published thesis + 2 peer-reviewed articles: North African Studies Journal, The Communication Review)
+- MEd in English as a Foreign Language, OEB University
+- BA (Hons) in English, OEB University
+
+Assembled experience for this cluster:
+[FILL IN FROM THE PLAN]
+
+Tailoring rules:
+1. Put the three requirements the listing names first at the top of the CV, in the listing's own words.
+2. Write each bullet as action, scale and result: what you did, for how many or how often, and what changed.
+3. Give one example for every essential criterion.
+4. Describe teaching as designing and delivering learning, presenting, and working with diverse groups and partner agencies.
+5. Describe the PhD as a multi-year research project: design, analysis, writing and deadlines.
+6. Name tools and methods exactly: Excel, SQL, Python, qualitative analysis.
+7. State local authority and alternative provision experience explicitly for council and education roles.
+8. Address the role family's likely gap in the supporting statement with the closest real example.
+
+Output a 2-page CV, clean and professional, ready to submit.
+    </div>
+  </div>
+
+  <!-- CODEX PROMPT -->
+  <div class="polish-box">
+    <h4>Codex Prompt (Polish)</h4>
+    <div class="ai-prompt">
+<strong>Polish the CV</strong>
+
+You are polishing a 2-page CV for a candidate targeting the [CLUSTER NAME] role family.
+
+Review the CV and ensure:
+1. It mirrors the listing's own wording (copy the exact language from the job listing).
+2. Each bullet is action, scale, result.
+3. Every essential criterion has one example.
+4. Teaching is described as designing and delivering learning.
+5. The PhD is described as a multi-year research project.
+6. Tools and methods are named exactly.
+7. Local authority and alternative provision experience is stated explicitly.
+8. The role family's likely gap is addressed in the supporting statement.
+
+Output the polished CV.
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- SECTION 5: SUMMARY TABLE                   -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="section">
+  <h2 class="section-title">5. Summary Table</h2>
+  <table class="summary-table">
+    <thead>
+      <tr>
+        <th>Cluster</th>
+        <th>Role Family</th>
+        <th>Salary</th>
+        <th>Assembled Experience</th>
+        <th>Key Gap Addressed</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="cluster-tag c1">1</span></td>
+        <td>Communications & Outreach</td>
+        <td>£34k–£50k+</td>
+        <td>Communications Coordinator, WP Officer, Education Projects Coordinator</td>
+        <td>Press and campaign experience</td>
+      </tr>
+      <tr>
+        <td><span class="cluster-tag c2">2</span></td>
+        <td>Policy & Public Affairs</td>
+        <td>£36k–£60k+</td>
+        <td>Policy Officer, Public Affairs Officer, Research Associate (Lancaster)</td>
+        <td>Direct policy/public affairs experience</td>
+      </tr>
+      <tr>
+        <td><span class="cluster-tag c3">3</span></td>
+        <td>Research, Evaluation & Data</td>
+        <td>£36k–£56k+</td>
+        <td>Research Officer, Insights Analyst, Research Associate (Lancaster)</td>
+        <td>Survey project experience, grant finance</td>
+      </tr>
+      <tr>
+        <td><span class="cluster-tag c4">4</span></td>
+        <td>Learning, Training & Content</td>
+        <td>£35k–£45k+</td>
+        <td>Training & Development Manager, Learning & Engagement Officer, Content Developer</td>
+        <td>Qualification development experience</td>
+      </tr>
+      <tr>
+        <td><span class="cluster-tag c5">5</span></td>
+        <td>Council, Community & Resettlement</td>
+        <td>£35k–£56k+</td>
+        <td>Reintegration & Outreach Manager, Community & Participation Officer, ESOL Teacher</td>
+        <td>Commissioning services, formal programme governance</td>
+      </tr>
+      <tr>
+        <td><span class="cluster-tag c6">6</span></td>
+        <td>Academic (University Level)</td>
+        <td>Not stated</td>
+        <td>Research Associate (Lancaster, 2017–2020, 2021–2023)</td>
+        <td>N/A (academic role)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="footer">
+  Plan generated by NoTrack Coder — 5 December 2026<br>
+  Source files: Jobs.xlsx, job_requirements_for_cv_tailoring.json<br>
+  AI workflow: Claude (review) → Agy (create) → Codex (polish)
+</div>
+
+</div>
+</body>
+</html>

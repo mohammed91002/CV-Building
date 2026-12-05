@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "title": "Job requirements summary for CV tailoring",
+    "created": "2026-12-05",
+    "basis": "About 50 London job listings read in full on LinkedIn on 5 December 2026, across five groups: communications and outreach, higher-paid roles, policy, skilled specialist roles, and council and resettlement roles.",
+    "caveats": [
+      "Frequencies are judgements from the listings read, not a full count, except where a sample count is given.",
+      "Closing dates and salaries are as listed on 5 December 2026 and may change; check each listing before applying.",
+      "Roles closing on 6 December 2026 and roles already closed are left out of open_roles."
+    ],
+    "how_to_use": "For each application: pick the matching role_family, copy its cv_emphasis into the profile and top bullets, make sure every core_requirement has one evidence bullet, mirror the listing's own wording using the keywords, and address the family's likely_gaps directly."
+  },
+  "candidate_profile": {
+    "location": "London, UK",
+    "salary_floor_gbp": 36000,
+    "qualifications": [
+      "PhD in Languages and Cultures (Lancaster University)",
+      "MA in English and Education",
+      "Degree in English language"
+    ],
+    "work_background": [
+      "Learning Support Assistant in an alternative provision school",
+      "ESOL teacher",
+      "Unqualified teacher with local authority involvement"
+    ],
+    "skills_in_development": ["SQL", "Python", "Advanced Excel"],
+    "constraints": ["No Qualified Teacher Status, so roles requiring a teaching qualification are excluded"]
+  },
+  "core_requirements": [
+    {
+      "id": "writing",
+      "requirement": "Clear writing for different audiences: reports, briefings, recommendations",
+      "frequency": "almost all",
+      "sample_count_of_12": 9,
+      "keywords": ["report writing", "briefings", "policy advice", "plain English", "translate complex information", "written communication"],
+      "evidence_to_show": "A named document you wrote, who it was for, and what decision or change followed.",
+      "candidate_evidence_sources": ["PhD thesis and any publications", "Reports or proposals written at school", "Teaching materials adapted for ESOL learners"]
+    },
+    {
+      "id": "stakeholders",
+      "requirement": "Building working relationships across teams and outside organisations",
+      "frequency": "almost all",
+      "sample_count_of_12": 11,
+      "keywords": ["stakeholder engagement", "partnership working", "multi-agency", "collaboration", "influencing", "relationship building"],
+      "evidence_to_show": "Which organisations or professionals you worked with, how often, and the shared result.",
+      "candidate_evidence_sources": ["Work with local authority staff, families, referring schools and external professionals in alternative provision", "Work with academic supervisors and research participants"]
+    },
+    {
+      "id": "organisation",
+      "requirement": "Managing several pieces of work and deadlines, mostly independently",
+      "frequency": "almost all",
+      "sample_count_of_12": 11,
+      "keywords": ["competing priorities", "deadlines", "work independently", "planning", "delivering at pace", "attention to detail"],
+      "evidence_to_show": "A period with overlapping commitments, how you prioritised, and that deadlines were met.",
+      "candidate_evidence_sources": ["Completing a PhD alongside teaching", "Planning and delivering courses to a timetable"]
+    },
+    {
+      "id": "evidence_and_analysis",
+      "requirement": "Gathering and analysing information or data and turning it into a recommendation",
+      "frequency": "almost all policy, council and research roles; common elsewhere",
+      "sample_count_of_12": 6,
+      "keywords": ["qualitative and quantitative", "data analysis", "research", "evaluation", "evidence-based", "insight", "recommendations", "monitoring"],
+      "evidence_to_show": "The question, the data or sources used, the method, and the recommendation made.",
+      "candidate_evidence_sources": ["Doctoral research design and analysis", "Tracking learner progress or attendance data", "SQL, Python and Excel projects"]
+    },
+    {
+      "id": "presenting",
+      "requirement": "Presenting, facilitating meetings or workshops, handling questions",
+      "frequency": "most",
+      "keywords": ["presentation skills", "facilitation", "training delivery", "workshops", "verbal communication"],
+      "evidence_to_show": "Audience size and type, the format, and feedback or outcome.",
+      "candidate_evidence_sources": ["Classroom teaching", "Conference or seminar presentations"]
+    },
+    {
+      "id": "office_tools",
+      "requirement": "Microsoft Office, with Excel named most often",
+      "frequency": "most",
+      "keywords": ["Microsoft 365", "Excel", "Word", "PowerPoint", "Power BI", "SharePoint"],
+      "evidence_to_show": "A specific task done in the tool, such as a tracker, dashboard or analysis.",
+      "candidate_evidence_sources": ["Advanced Excel study", "Any trackers or reports built at work"]
+    }
+  ],
+  "experience_requirements": [
+    {
+      "id": "project_delivery",
+      "requirement": "Delivering a project or programme from start to finish",
+      "frequency": "almost all",
+      "keywords": ["project management", "programme delivery", "coordination", "governance", "risk", "milestones", "evaluation"],
+      "evidence_to_show": "Aim, your role, timeline, people involved, result and what you measured."
+    },
+    {
+      "id": "cross_organisation_work",
+      "requirement": "Coordinating partners, agencies or departments towards one result",
+      "frequency": "almost all council roles; most others",
+      "keywords": ["multi-agency", "partnership", "voluntary and community sector", "cross-departmental"],
+      "evidence_to_show": "Named types of partner and what was agreed or delivered together."
+    },
+    {
+      "id": "used_outputs",
+      "requirement": "Producing written outputs that informed a decision",
+      "frequency": "most",
+      "keywords": ["reports for senior leaders", "briefings", "consultation responses", "evaluation reports"],
+      "evidence_to_show": "Who read it and what they did as a result."
+    },
+    {
+      "id": "events_and_engagement",
+      "requirement": "Organising events, consultations, training sessions or stakeholder meetings",
+      "frequency": "most",
+      "sample_count_of_12": 8,
+      "keywords": ["events", "engagement", "consultation", "workshops", "outreach"],
+      "evidence_to_show": "Number of events, attendance, and your responsibility."
+    },
+    {
+      "id": "diverse_communities",
+      "requirement": "Working with diverse communities, young people or service users",
+      "frequency": "common in council, charity and education roles",
+      "keywords": ["diverse communities", "inclusion", "young people", "safeguarding", "under-represented groups", "lived experience"],
+      "evidence_to_show": "Who you worked with, in what setting, and the outcome for them."
+    }
+  ],
+  "work_background_expected": {
+    "setting": "A professional role in the public sector, a council, education or a charity; usually desirable, not essential. Council roles often want an understanding of how local government works.",
+    "years": "Two to five years where a number is given; most give none and judge by examples.",
+    "degree": "Rarely a specific subject. Most say nothing or 'degree or equivalent experience'.",
+    "checks": "DBS check for roles involving children or vulnerable people; basic security checks for civil service roles."
+  },
+  "differentiators_for_higher_pay": [
+    {"factor": "Sector knowledge", "examples": ["housing", "health", "justice", "migration policy", "local government"]},
+    {"factor": "Money", "examples": ["managing a budget", "grant administration", "commissioning services"]},
+    {"factor": "Management", "examples": ["line-managing staff", "leading a programme"]},
+    {"factor": "Specialist methods", "examples": ["survey design", "statistics software", "advanced SQL", "press office experience"]}
+  ],
+  "role_families": [
+    {
+      "family": "Communications and outreach",
+      "typical_titles": ["Communications Officer", "Widening Participation Coordinator", "Engagement Officer", "Education Projects Coordinator"],
+      "pay_seen_gbp": "34,000 to 50,000",
+      "extra_requirements": ["Content and social media for communications roles", "Press office experience for media roles", "Presenting to schools and work with young people for outreach roles"],
+      "cv_emphasis": ["Writing for varied audiences", "Presenting and teaching", "Work with young people", "Events"],
+      "likely_gaps": ["Press and campaign experience"]
+    },
+    {
+      "family": "Policy",
+      "typical_titles": ["Policy Advisor", "Policy Officer", "Policy and Public Affairs Officer", "Analyst"],
+      "pay_seen_gbp": "36,000 to 53,000",
+      "extra_requirements": ["Analysing evidence and making recommendations", "Drafting briefings and advice", "Understanding of how government or local government works", "Civil service roles assess named behaviours and use online tests"],
+      "cv_emphasis": ["Research and analysis", "Concise written advice", "Education sector knowledge"],
+      "likely_gaps": ["Direct policy or public affairs experience", "Knowledge of local government structures"]
+    },
+    {
+      "family": "Research support and evaluation",
+      "typical_titles": ["Research Coordinator", "Research Officer", "Senior Research Executive", "Insights Analyst"],
+      "pay_seen_gbp": "36,000 to 56,000",
+      "extra_requirements": ["Qualitative and quantitative methods", "Reporting and dashboards", "SQL or statistics software for analyst roles", "Knowledge of UK higher education and research funding for university roles"],
+      "cv_emphasis": ["Doctoral research", "Data skills", "Report writing"],
+      "likely_gaps": ["Survey project experience", "Grant finance", "Advanced SQL in a work setting"]
+    },
+    {
+      "family": "Learning, training and content development",
+      "typical_titles": ["Learning and Development Partner", "Learning Designer", "Content Developer", "Training and Development Manager"],
+      "pay_seen_gbp": "35,000 to 45,000",
+      "extra_requirements": ["Designing and delivering learning", "Digital learning tools", "Subject knowledge in English for qualification development", "Briefing and managing writers"],
+      "cv_emphasis": ["Teaching and course design", "English subject expertise", "Assessment knowledge"],
+      "likely_gaps": ["Formal qualification development experience", "Digital learning design tools"]
+    },
+    {
+      "family": "Council programmes, community and resettlement",
+      "typical_titles": ["Programme Officer", "Project Lead (Migration)", "Community Safety Programme Officer", "Resettlement Officer", "Participation Officer"],
+      "pay_seen_gbp": "43,000 to 56,000, or about 35 an hour for agency contracts",
+      "extra_requirements": ["Multi-agency coordination", "Monitoring performance and reporting", "Engagement with residents and community organisations", "For migration roles: knowledge of Homes for Ukraine and other refugee schemes; sometimes commissioning experience"],
+      "cv_emphasis": ["Local authority involvement", "ESOL teaching and work with migrant learners", "Alternative provision and inclusion", "Data and reporting"],
+      "likely_gaps": ["Commissioning services", "Formal programme governance", "Leading community engagement programmes"]
+    }
+  ],
+  "open_roles": [
+    {"title": "Adult Social Care Policy Advisor", "employer": "Department of Health and Social Care", "family": "Policy", "salary": "36,208", "closes": "2026-12-09", "key_requirements": ["clear writing", "weighing evidence", "organisation", "relationships", "no subject requirement"], "link": "https://www.linkedin.com/jobs/view/4494907297/"},
+    {"title": "Research Officer", "employer": "Ealing Council", "family": "Research support and evaluation", "salary": "53,900 to 56,100", "closes": "2026-12-09", "key_requirements": ["qualitative and quantitative research", "local government knowledge", "master's in public health, evaluation or related field"], "link": "https://www.linkedin.com/jobs/view/4493806673/"},
+    {"title": "Community Knowledge and Participation Officer", "employer": "Ealing Council", "family": "Council programmes, community and resettlement", "salary": "53,919 to 56,058", "closes": "2026-12-07", "key_requirements": ["leading community engagement programmes", "community research", "report writing", "monitoring and evaluation"], "link": "https://www.linkedin.com/jobs/view/4492378376/"},
+    {"title": "Policy Officer, Secondary education", "employer": "National Education Union", "family": "Policy", "salary": "not stated", "closes": "2026-12-10 midday", "key_requirements": ["policy work on secondary and post-16 education", "curriculum and assessment"], "link": "https://www.linkedin.com/jobs/view/4492040392/"},
+    {"title": "Strategy and Governance Officer", "employer": "London Borough of Hackney", "family": "Policy", "salary": "50,778 to 52,920", "closes": "2026-12-13", "key_requirements": ["governance", "risk", "project support for education services"], "link": "https://www.linkedin.com/jobs/view/4496317032/"},
+    {"title": "Media Literacy Policy Manager", "employer": "Ofcom", "family": "Policy", "salary": "not stated", "closes": "2026-12-13", "key_requirements": ["partnerships", "evaluation", "budget management", "sector credibility"], "link": "https://www.linkedin.com/jobs/view/4498536046/"},
+    {"title": "Policy and Advocacy Officer", "employer": "CPRE", "family": "Policy", "salary": "36,000 to 42,000", "closes": "2026-12-14 09:00", "key_requirements": ["two to five years' policy experience", "land use or environment policy", "mapping or data visualisation"], "link": "https://www.linkedin.com/jobs/view/4493819143/"},
+    {"title": "Media and Digital Officer", "employer": "National Centre for Social Research", "family": "Communications and outreach", "salary": "35,000 to 40,000", "closes": "2026-12-15", "key_requirements": ["three to five years in media or communications", "news judgement", "social media", "explaining research"], "link": "https://www.linkedin.com/jobs/view/4495503284/"},
+    {"title": "Labour Market Directorate Policy Advisors", "employer": "Department for Work and Pensions", "family": "Policy", "salary": "45,225", "closes": "2026-12-15", "key_requirements": ["analysis and recommendations", "communication", "managing priorities"], "note": "Not London for outside applicants", "link": "https://www.linkedin.com/jobs/view/4496980413/"},
+    {"title": "Community Safety Programme Officer", "employer": "Brent Council", "family": "Council programmes, community and resettlement", "salary": "43,449 to 46,161", "closes": "2026-12-17", "key_requirements": ["stakeholder engagement", "project coordination", "partnership or multi-agency experience"], "link": "https://www.linkedin.com/jobs/view/4497346201/"},
+    {"title": "Analyst, Education, Skills and Communications", "employer": "Technopolis Group", "family": "Policy", "salary": "not stated", "closes": "2026-12-23", "key_requirements": ["postgraduate degree in any subject", "research methods", "critical analysis", "excellent writing"], "link": "https://www.linkedin.com/jobs/view/4489252754/"},
+    {"title": "Widening Participation Coordinator", "employer": "LSE", "family": "Communications and outreach", "salary": "37,244 to 42,397", "closes": "2027-01-03", "key_requirements": ["knowledge of UK education and widening participation", "work with young people", "events and projects"], "link": "https://www.linkedin.com/jobs/view/4496003114/"},
+    {"title": "College Research Coordinator", "employer": "SOAS University of London", "family": "Research support and evaluation", "salary": "36,400 to 43,000", "closes": "2027-01-04", "key_requirements": ["organisation", "communication", "supporting funded projects", "administrative experience accepted"], "link": "https://www.linkedin.com/jobs/view/4496224668/"},
+    {"title": "Post Award Officer", "employer": "SOAS University of London", "family": "Research support and evaluation", "salary": "44,100 to 51,500", "closes": "2027-01-04", "key_requirements": ["post-award grant experience", "financial skills"], "link": "https://www.linkedin.com/jobs/view/4496222816/"},
+    {"title": "Reintegration, Outreach and Alternative Provision Manager", "employer": "Ealing Alternative Provision", "family": "Council programmes, community and resettlement", "salary": "54,060 to 59,439 pro rata, term time", "closes": "2027-01-04 09:00", "key_requirements": ["leadership of outreach and alternative provision services", "work with mainstream schools", "service improvement"], "link": "https://www.linkedin.com/jobs/view/4495422055/"},
+    {"title": "Education Projects Coordinator", "employer": "RIBA", "family": "Communications and outreach", "salary": "34,000 to 38,000", "closes": "2027-01-05", "key_requirements": ["project coordination", "grant or higher education administration", "Excel", "written communication"], "link": "https://www.linkedin.com/jobs/view/4487177534/"},
+    {"title": "ECRN Training and Development Manager", "employer": "The British Academy", "family": "Learning, training and content development", "salary": "43,200", "closes": "2027-01-06", "key_requirements": ["managing training programmes", "knowledge of UK higher education and research", "budget oversight", "line management"], "link": "https://www.linkedin.com/jobs/view/4494654162/"},
+    {"title": "Policy and Public Affairs Officer", "employer": "Lewisham Council", "family": "Policy", "salary": "45,696 to 47,367", "closes": "not stated", "key_requirements": ["policy or strategy experience", "understanding of local government", "qualitative and quantitative research", "public affairs"], "link": "https://www.linkedin.com/jobs/view/4494873673/"},
+    {"title": "Learning and Engagement Officer", "employer": "Parliamentary Digital Service", "family": "Learning, training and content development", "salary": "37,800 to 42,000", "closes": "not stated", "key_requirements": ["delivering training", "presentation skills", "relationship building"], "link": "https://www.linkedin.com/jobs/view/4495299899/"},
+    {"title": "Advanced Specialist, Content Developer (GCSE and A-level English)", "employer": "Pearson", "family": "Learning, training and content development", "salary": "not stated", "closes": "not stated", "key_requirements": ["English subject knowledge", "assessment and education policy", "project management", "qualification development experience"], "link": "https://www.linkedin.com/jobs/view/4495046787/"},
+    {"title": "Learning and Development Partner", "employer": "Parkinson's UK", "family": "Learning, training and content development", "salary": "45,000", "closes": "not stated", "key_requirements": ["designing and delivering learning", "e-learning", "evaluation"], "link": "https://www.linkedin.com/jobs/view/4496526500/"},
+    {"title": "Insights Analyst (special needs and alternative provision)", "employer": "Achieving for Children", "family": "Research support and evaluation", "salary": "47,300 to 50,700", "closes": "not stated", "key_requirements": ["advanced SQL", "dashboards", "forecasting", "plain-English reporting"], "note": "Based in Windsor and Maidenhead", "link": "https://www.linkedin.com/jobs/view/4488378292/"},
+    {"title": "Senior Research Executive (Education, Children and Families)", "employer": "Ipsos", "family": "Research support and evaluation", "salary": "not stated", "closes": "not stated", "key_requirements": ["qualitative and quantitative methods", "survey design", "statistics software", "report writing"], "link": "https://www.linkedin.com/jobs/view/4495271819/"},
+    {"title": "Senior Policy Research Officer", "employer": "NSPCC", "family": "Policy", "salary": "not stated", "closes": "not stated", "key_requirements": ["research design", "quantitative and qualitative methods", "evidence-based argument"], "link": "https://www.linkedin.com/jobs/view/4488307101/"},
+    {"title": "Project Lead, Migration", "employer": "A London council, through Reed Talent Solutions", "family": "Council programmes, community and resettlement", "salary": "34.78 an hour", "closes": "not stated", "key_requirements": ["project delivery", "engagement events", "data analysis", "knowledge of refugee schemes", "commissioning experience"], "link": "https://www.linkedin.com/jobs/view/4490461069/"},
+    {"title": "Domestic Abuse Programme Officer", "employer": "Barnet Council", "family": "Council programmes, community and resettlement", "salary": "not stated", "closes": "not stated", "key_requirements": ["degree in any subject or comparable experience", "multi-agency coordination", "data analysis", "report writing"], "link": "https://www.linkedin.com/jobs/view/4493827933/"}
+  ],
+  "tailoring_rules": [
+    "Put the three requirements the listing names first at the top of the CV, in the listing's own words.",
+    "Write each bullet as action, scale and result: what you did, for how many or how often, and what changed.",
+    "Give one example for every essential criterion; council and civil service employers score applications criterion by criterion.",
+    "Describe teaching as designing and delivering learning, presenting, and working with diverse groups and partner agencies.",
+    "Describe the PhD as a multi-year research project: design, analysis, writing and deadlines.",
+    "Name tools and methods exactly: Excel, SQL, Python, qualitative analysis.",
+    "State local authority and alternative provision experience explicitly for council and education roles.",
+    "Address the role family's likely gap in the supporting statement with the closest real example.",
+    "For civil service roles, structure statements around the behaviours named in the listing and complete the online tests before the deadline."
+  ]
+}
